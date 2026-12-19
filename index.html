@@ -66,5 +66,20 @@ Materiał: tytan Grade 5 (E = 110000 MPa, ν = 0.34, granica plastyczności ok. 
 Maksymalne obciążenia znajdują się przymiejscu mocowania z racji na wzrost naprężęń w miejscu
 gdzie materiał nie może się swobodnie odkształcić lub przemieścić
   </div>
+  <h2>Model 2 — animacja</h2>
+  <!-- C: src = wynik_02.glb;  F: zmień na wynik_03_scena.glb -->
+  <model-viewer
+    src="zal_scena.glb"
+    ios-src=""
+    alt="Belka wspornikowa z mapą naprężeń von Misesa"
+    ar
+    ar-modes="scene-viewer quick-look webxr"
+    ar-scale="fixed"
+    camera-controls
+    shadow-intensity="1"
+    exposure="1"
+    camera-orbit="35deg 70deg auto">
+    <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
+
 </body>
 </html>
